@@ -2,7 +2,7 @@
   {
     "id": "my-custom-blip",
     "type": "blip",
-    "name": "My Custom Track",
+    "name": "My Custom Blip",
     "description": "none",
     "url": "https://raw.githubusercontent.com/JixelPixel/Voice-Blips/refs/heads/main/snd_flowery_voicenoise_loop.wav"
   }

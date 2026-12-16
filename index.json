@@ -1,0 +1,9 @@
+[
+  {
+    "id": "my-custom-blip",
+    "type": "bgm",
+    "name": "My Custom Track",
+    "description": "none",
+    "url": "https://raw.githubusercontent.com/JixelPixel/Voice-Blips/refs/heads/main/snd_flowery_voicenoise_loop.wav"
+  }
+]
